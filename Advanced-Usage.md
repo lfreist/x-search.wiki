@@ -4,10 +4,10 @@ in this chapter, we will provide a full guide of implementing custom components 
 
 # Implementing Custom Components
 
-## DataProvider - Reader
+## DataProvider
 
-## Processor
+## Inline-Processor
 
-## Searcher
+## Return-Processor
 
 # Implementing Custom Result-Types
