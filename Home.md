@@ -17,7 +17,7 @@ Lets start by introducing x-search's simple API for building a basic grep-like s
 int main(int argc, char** argv) {
   auto searcher = xs::extern_search<xs::lines>(argv[1], argv[2], false, 1);
   for (auto const& line : *searcher->getResult()) {
-    std::cout << line << '\n'
+    std::cout << line << '\n';
   }
 }
 ```
@@ -41,6 +41,6 @@ user    0m0.716s
 sys     0m0.469s
 ```
 
-Oh okay, we are 3 times *faster* than the golden standard GNU grep... With effectively 3 lines of code in our main function.
+Oh okay, we are 3 times *faster* than the golden standard GNU grep... With effectively 4 lines of code in our main function.
 
 Your turn to play around a little bit to stress test x-search! The sample data that were used can be downloaded [here](https://object.pouta.csc.fi/OPUS-OpenSubtitles/v2016/mono/en.txt.gz). Just decompress them and start searching!
