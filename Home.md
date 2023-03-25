@@ -5,7 +5,7 @@ It includes two different kinds of APIs: First, a simple yet powerful one-functi
 Lets start by introducing x-search's simple API for building a basic grep-like search tool.
 
 # Create a simple grep-like executable using x-search:
-> This executable is very limited and only supports counting or printing matching lines.
+> This executable is very limited and only supports printing matching lines.
 
 1. Include `x-search` to your project as described [here](https://github.com/lfreist/x-search/wiki/Installation#include-into-c-cmake-project-using-git-modules).
 2. add the following code:
