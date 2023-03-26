@@ -23,7 +23,7 @@ int main(int argc, char** argv) {
 ```
 3. Build it and link against xsearch as described [here]([here](https://github.com/lfreist/x-search/wiki/Installation#include-into-c-cmake-project-using-git-modules))
 
-Done! We have created a grep-like command line search tool. Lets check if it can be as fast as GNU grep...
+Done! We have created a grep-like command line search tool. Let's check if it can be as fast as GNU grep...
 
 ```bash
 # GNU grep:
